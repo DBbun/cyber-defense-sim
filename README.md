@@ -50,7 +50,7 @@ cyber-defense-sim/
 │   ├── model_responses.csv   # 7,917 synthetic placeholder responses (is_synthetic=1)
 │   ├── scores.csv            # 7,917 synthetic placeholder scores (is_synthetic=1)
 │   ├── scenario_summary.csv  # Aggregate stats per scenario
-│   └── parameters_used.csv  # Exact parameters used in this run
+│   └── parameters_used.csv   # Exact parameters used in this run
 └── figures/
     ├── fig1_mean_composite_by_scenario.png
     ├── fig2_hallucination_vs_noise.png
