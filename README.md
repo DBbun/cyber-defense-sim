@@ -87,12 +87,12 @@ with open('data/model_tasks.csv') as f:
 responses = []
 for task in tasks:
     resp = client.chat.completions.create(
-        model='gpt-4o',
+        model='gpt-5.5',
         messages=[{'role': 'user', 'content': task['prompt_template']}]
     )
     responses.append({
         'task_id':       task['task_id'],
-        'model_name':    'gpt-4o',
+        'model_name':    'gpt-5.5',
         'response_text': resp.choices[0].message.content,
     })
 
