@@ -40,7 +40,6 @@ This repository contains a synthetic benchmark and evaluation harness for measur
 cyber-defense-sim/
 ├── Simulator.py              # Reproducible simulator (run to regenerate all data)
 ├── Spec.json                 # Parameter specification
-├── OpenAI_Grant_Proposal.txt # Full grant application text
 ├── data/
 │   ├── organizations.csv     # 49 synthetic organizations
 │   ├── assets.csv            # 192 assets with criticality and RFC-5737 IPs
@@ -186,7 +185,7 @@ To add a new model's responses, append rows to `model_responses.csv` and run the
 | `Simulator.py`, all scripts | MIT License |
 | `data/*.csv`, `figures/*.png` | CC BY 4.0 |
 
-© 2024–2026 DBbun LLC · [dbbun.com](https://dbbun.com) · Cambridge, MA, USA
+© 2026 DBbun LLC · [dbbun.com](https://dbbun.com) · Cambridge, MA, USA
 CAGE: 16VU3 · UEI: QY39Y38E6WG8
 
 ---
@@ -200,11 +199,3 @@ Kartoun, U. (2026). DBbun Cyber Defense Simulator: A Reproducible Open Benchmark
 for Evaluating LLMs on Defensive SOC Tasks. DBbun LLC. Cambridge, MA.
 https://github.com/DBbun/cyber-defense-sim
 ```
-
----
-
-## Related
-
-- Dataset on Hugging Face: `huggingface.co/datasets/DBbun/cyber-defense-sim`
-- DBbun platform: `dbbun.com`
-- OpenAI Cybersecurity Grant Program: `openai.com/cybersecurity-grant`
