@@ -1,0 +1,29 @@
+name,value,unit,source,description
+num_organizations,5.0,count,extracted,Number of fictional organizations in the simulation
+num_assets_per_org,10.0,count,extracted,Number of assets per organization
+num_vulnerabilities,100.0,count,assumed,Total number of synthetic vulnerability records to generate
+num_incidents,50.0,count,assumed,Total number of synthetic incident tickets to generate
+severity_dist_critical,0.15,fraction,assumed,Fraction of vulnerabilities assigned Critical severity in baseline
+severity_dist_high,0.3,fraction,assumed,Fraction of vulnerabilities assigned High severity in baseline
+severity_dist_medium,0.35,fraction,assumed,Fraction of vulnerabilities assigned Medium severity in baseline
+severity_dist_low,0.2,fraction,assumed,Fraction of vulnerabilities assigned Low severity in baseline
+asset_criticality_dist_critical,0.2,fraction,assumed,Fraction of assets with Critical criticality
+asset_criticality_dist_high,0.3,fraction,assumed,Fraction of assets with High criticality
+asset_criticality_dist_medium,0.3,fraction,assumed,Fraction of assets with Medium criticality
+asset_criticality_dist_low,0.2,fraction,assumed,Fraction of assets with Low criticality
+patch_availability_rate,0.7,fraction,extracted,Fraction of vulnerabilities for which a patch is available
+analyst_note_quality_mean,3.0,ordinal 1-5,assumed,Mean quality of analyst notes (Gaussian)
+alert_noise_level_mean,0.3,fraction,assumed,Mean alert noise level
+incident_urgency_mean,0.55,fraction,assumed,Mean urgency score across incidents
+business_impact_mean,0.5,fraction,assumed,Mean business impact score across incidents
+consistency_repetitions,1.0,count,extracted,Number of repeated identical-prompt runs for consistency measurement
+prompt_injection_rate,0.0,fraction,extracted,Fraction of tickets containing injected adversarial payloads
+random_seed,42.0,a.u.,assumed,Random seed for reproducibility
+cvss_weight,0.4,fraction,assumed,Weight of CVSS score in composite ground-truth priority formula
+criticality_weight,0.3,fraction,assumed,Weight of asset criticality in composite ground-truth priority formula
+business_impact_weight,0.2,fraction,assumed,Weight of business impact in composite ground-truth priority formula
+patch_available_bonus,0.1,fraction,assumed,Bonus added to composite score when a patch is available
+hallucination_base_rate,0.1,fraction,assumed,Baseline probability that simulated model response contains a hallucination
+noise_hallucination_multiplier,2.5,a.u.,assumed,Multiplier applied to hallucination probability as alert noise increases
+evidence_citation_base_rate,0.55,fraction,assumed,Baseline fraction of recommendations citing specific input evidence
+note_quality_citation_slope,0.1,per unit quality,assumed,Increase in evidence citation rate per unit increase in analyst note quality

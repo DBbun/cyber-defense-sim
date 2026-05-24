@@ -1,0 +1,50 @@
+org_id,org_name,sector,size_category,region
+ORG-0005,Vortex Analytics,Technology,Small,Northeast US
+ORG-0001,Kestrel Networks,Technology,Large,Southeast US
+ORG-0002,Daedalus Networks,Technology,Medium,Southeast US
+ORG-0003,Proxima Analytics,Technology,Small,Southwest US
+ORG-0004,Sentinel Works,Technology,Small,Pacific Northwest
+ORG-0017,Umbra Technologies,Technology,Enterprise,Northeast US
+ORG-0033,Ulysses Corp,Technology,Small,Northeast US
+ORG-0043,Zenith Security,Technology,Medium,Southeast US
+ORG-0042,Waypoint Security,Technology,Small,Pacific Northwest
+ORG-0044,Cipher Analytics,Technology,Medium,Southwest US
+ORG-0050,Onyx Systems,Technology,Enterprise,Southeast US
+ORG-0038,Kestrel Networks,Technology,Enterprise,Pacific Northwest
+ORG-0009,Helix Analytics,Technology,Large,Northeast US
+ORG-0024,Eclipse DataOps,Technology,Medium,Southwest US
+ORG-0025,Quantum Shield,Technology,Enterprise,Midwest US
+ORG-0027,Cortex Dynamics,Technology,Large,Southeast US
+ORG-0019,Eagle DataOps,Technology,Medium,Midwest US
+ORG-0031,Fortress Tech,Technology,Small,Northeast US
+ORG-0023,Jaxon Cyber,Technology,Enterprise,Northeast US
+ORG-0034,Harbour Analytics,Technology,Large,Midwest US
+ORG-0016,Obsidian Networks,Technology,Large,Northeast US
+ORG-0010,Redwood Cyber,Technology,Enterprise,Pacific Northwest
+ORG-0012,Vortex Analytics,Technology,Small,West Coast US
+ORG-0045,Vantage Systems,Technology,Small,Pacific Northwest
+ORG-0037,Xenon Labs,Technology,Large,Southwest US
+ORG-0006,Kraken InfoSec,Technology,Large,Pacific Northwest
+ORG-0028,Maeron Group,Technology,Medium,Southwest US
+ORG-0035,Tempest DataOps,Technology,Small,Northeast US
+ORG-0036,Grentham Corp,Technology,Medium,Midwest US
+ORG-0020,Sentinel Works,Technology,Small,Southeast US
+ORG-0011,Lancer InfoSec,Technology,Small,West Coast US
+ORG-0026,Nexaris Labs,Technology,Large,West Coast US
+ORG-0018,Bedrock InfoSec,Technology,Large,Southeast US
+ORG-0049,Meridian Group,Technology,Large,Midwest US
+ORG-0007,Apex InfoSystems,Technology,Medium,Southwest US
+ORG-0048,Nova Analytics,Technology,Large,Southwest US
+ORG-0041,Delphi Networks,Technology,Small,Pacific Northwest
+ORG-0013,Raven Secure,Technology,Medium,Pacific Northwest
+ORG-0032,Eurus Technologies,Technology,Medium,Southeast US
+ORG-0008,Javelin Security,Technology,Enterprise,West Coast US
+ORG-0015,Flare Security,Technology,Large,Southwest US
+ORG-0021,Concord Systems,Technology,Medium,Southwest US
+ORG-0046,Paragon Security,Technology,Large,Northeast US
+ORG-0047,Bastion Corp,Technology,Medium,Northeast US
+ORG-0039,Quartz Networks,Technology,Large,West Coast US
+ORG-0014,Aralux Systems,Technology,Large,Northeast US
+ORG-0030,Altera Networks,Technology,Medium,Pacific Northwest
+ORG-0029,Daedalus Networks,Technology,Large,Southeast US
+ORG-0022,Stratos Labs,Technology,Enterprise,West Coast US

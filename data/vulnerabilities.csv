@@ -1,0 +1,227 @@
+vuln_id,cve_id_synthetic,vuln_description,cvss_score,severity_level,affected_asset_id,patch_available,patch_complexity,days_since_disclosure
+VULN-0061,CVE-DOC-3001,Informational banner disclosure on service 544,1.0,Low,ASSET-00047,0,High,470
+VULN-0079,CVE-DOC-6001,Weak password policy enforcement in module 384,4.2,Medium,ASSET-00044,1,Low,272
+VULN-0047,CVE-DOC-6002,Weak password policy enforcement in module 369,4.7,Medium,ASSET-00007,1,Low,253
+VULN-0031,CVE-DOC-6003,Outdated TLS configuration on service endpoint 451,5.1,Medium,ASSET-00009,1,High,575
+VULN-0065,CVE-DOC-8001,Insecure deserialization in API endpoint 124,6.6,High,ASSET-00014,1,High,270
+VULN-0018,CVE-DOC-8002,Privilege escalation via misconfigured service 178,5.6,High,ASSET-00009,0,High,599
+VULN-0037,CVE-DOC-3002,Missing security headers on web page 626,2.4,Low,ASSET-00050,0,Medium,598
+VULN-0042,CVE-DOC-3003,Weak cipher suite in legacy protocol handler 908,2.0,Low,ASSET-00010,1,Medium,371
+VULN-0075,CVE-DOC-6004,Outdated TLS configuration on service endpoint 404,5.0,Medium,ASSET-00021,1,Low,142
+VULN-0073,CVE-DOC-3004,Missing security headers on web page 762,3.1,Low,ASSET-00029,1,High,506
+VULN-0024,CVE-DOC-6005,Information disclosure via verbose error messages 965,5.4,Medium,ASSET-00041,1,Low,49
+VULN-0017,CVE-DOC-9001,Remote memory corruption in network stack handler 383,8.7,Critical,ASSET-00045,0,Low,157
+VULN-0040,CVE-DOC-8003,Insecure deserialization in API endpoint 494,6.2,High,ASSET-00018,0,High,164
+VULN-0036,CVE-DOC-6006,Information disclosure via verbose error messages 627,4.3,Medium,ASSET-00004,1,High,433
+VULN-0045,CVE-DOC-9002,Zero-day privilege escalation in kernel driver 273,7.9,Critical,ASSET-00015,0,High,66
+VULN-0022,CVE-DOC-8004,Insecure deserialization in API endpoint 556,6.9,High,ASSET-00034,1,Medium,391
+VULN-0051,CVE-DOC-3005,Informational banner disclosure on service 911,2.0,Low,ASSET-00015,1,High,480
+VULN-0027,CVE-DOC-3006,Informational banner disclosure on service 104,2.7,Low,ASSET-00026,1,High,258
+VULN-0001,CVE-DOC-8005,Privilege escalation via misconfigured service 738,7.1,High,ASSET-00023,1,High,12
+VULN-0019,CVE-DOC-3007,Informational banner disclosure on service 221,1.7,Low,ASSET-00016,0,High,118
+VULN-0052,CVE-DOC-9003,Zero-day privilege escalation in kernel driver 271,7.5,Critical,ASSET-00013,1,High,550
+VULN-0012,CVE-DOC-6007,Unvalidated redirect in authentication flow 918,3.8,Medium,ASSET-00034,1,Medium,657
+VULN-0013,CVE-DOC-6008,CSRF vulnerability in user management interface 775,3.9,Medium,ASSET-00029,1,Medium,115
+VULN-0056,CVE-DOC-3008,Missing security headers on web page 839,0.6,Low,ASSET-00010,0,Medium,446
+VULN-0078,CVE-DOC-6009,Weak password policy enforcement in module 673,4.5,Medium,ASSET-00019,1,Low,465
+VULN-0098,CVE-DOC-6010,CSRF vulnerability in user management interface 300,3.9,Medium,ASSET-00019,1,Low,270
+VULN-0077,CVE-DOC-8006,Path traversal vulnerability in file upload handler 750,6.1,High,ASSET-00036,1,High,183
+VULN-0032,CVE-DOC-3009,Missing security headers on web page 481,3.3,Low,ASSET-00036,0,High,109
+VULN-0091,CVE-DOC-3010,Weak cipher suite in legacy protocol handler 428,1.1,Low,ASSET-00005,1,High,306
+VULN-0020,CVE-DOC-3011,Missing security headers on web page 163,0.5,Low,ASSET-00039,1,High,520
+VULN-0035,CVE-DOC-6011,Weak password policy enforcement in module 924,3.7,Medium,ASSET-00014,1,High,204
+VULN-0085,CVE-DOC-6012,Unvalidated redirect in authentication flow 703,4.0,Medium,ASSET-00045,0,Low,383
+VULN-0099,CVE-DOC-3012,Informational banner disclosure on service 419,1.5,Low,ASSET-00041,1,Low,553
+VULN-0043,CVE-DOC-6013,Outdated TLS configuration on service endpoint 993,4.1,Medium,ASSET-00047,1,High,1
+VULN-0064,CVE-DOC-6014,Unvalidated redirect in authentication flow 303,4.2,Medium,ASSET-00045,1,High,332
+VULN-0082,CVE-DOC-3013,Non-critical dependency with known low-severity issue 946,0.4,Low,ASSET-00022,0,Medium,20
+VULN-0029,CVE-DOC-8007,Insecure deserialization in API endpoint 470,7.0,High,ASSET-00049,1,Low,372
+VULN-0049,CVE-DOC-8008,Path traversal vulnerability in file upload handler 914,6.6,High,ASSET-00038,1,Medium,246
+VULN-0054,CVE-DOC-6015,Information disclosure via verbose error messages 174,4.7,Medium,ASSET-00012,0,Low,247
+VULN-0053,CVE-DOC-9004,Remote memory corruption in network stack handler 852,8.6,Critical,ASSET-00026,1,High,81
+VULN-0083,CVE-DOC-3014,Non-critical dependency with known low-severity issue 391,1.9,Low,ASSET-00024,1,Low,498
+VULN-0000,CVE-DOC-8009,Cross-site scripting in dashboard component 171,6.8,High,ASSET-00009,1,Low,546
+VULN-0014,CVE-DOC-6016,CSRF vulnerability in user management interface 237,3.8,Medium,ASSET-00034,0,Low,132
+VULN-0038,CVE-DOC-6017,CSRF vulnerability in user management interface 214,5.4,Medium,ASSET-00042,0,High,487
+VULN-0090,CVE-DOC-8010,Insecure deserialization in API endpoint 956,7.2,High,ASSET-00014,0,High,170
+VULN-0026,CVE-DOC-6018,Weak password policy enforcement in module 879,3.6,Medium,ASSET-00008,1,Medium,541
+VULN-0016,CVE-DOC-8011,Cross-site scripting in dashboard component 840,7.0,High,ASSET-00012,0,High,434
+VULN-0009,CVE-DOC-8012,Insecure deserialization in API endpoint 563,6.0,High,ASSET-00041,1,Low,553
+VULN-0057,CVE-DOC-6019,Unvalidated redirect in authentication flow 462,4.2,Medium,ASSET-00001,1,High,707
+VULN-0055,CVE-DOC-6020,CSRF vulnerability in user management interface 799,3.6,Medium,ASSET-00004,1,Low,320
+VULN-0044,CVE-DOC-8013,Path traversal vulnerability in file upload handler 872,6.7,High,ASSET-00021,1,Medium,688
+VULN-0074,CVE-DOC-3015,Verbose logging exposing non-sensitive metadata 461,1.3,Low,ASSET-00041,0,High,383
+VULN-0034,CVE-DOC-6021,Unvalidated redirect in authentication flow 418,5.2,Medium,ASSET-00017,0,Medium,530
+VULN-0072,CVE-DOC-3016,Missing security headers on web page 224,1.1,Low,ASSET-00013,0,Medium,124
+VULN-0071,CVE-DOC-6022,Weak password policy enforcement in module 618,5.0,Medium,ASSET-00008,1,Low,231
+VULN-0003,CVE-DOC-6023,CSRF vulnerability in user management interface 386,4.7,Medium,ASSET-00007,1,Low,347
+VULN-0046,CVE-DOC-3017,Informational banner disclosure on service 250,1.7,Low,ASSET-00042,1,Low,603
+VULN-0033,CVE-DOC-8014,Privilege escalation via misconfigured service 255,5.6,High,ASSET-00030,0,High,236
+VULN-0084,CVE-DOC-3018,Verbose logging exposing non-sensitive metadata 276,2.4,Low,ASSET-00036,1,High,226
+VULN-0048,CVE-DOC-6024,Information disclosure via verbose error messages 208,4.4,Medium,ASSET-00046,0,Low,73
+VULN-0059,CVE-DOC-6025,Weak password policy enforcement in module 952,5.3,Medium,ASSET-00013,1,High,647
+VULN-0021,CVE-DOC-9005,Unauthenticated SQL injection in admin portal component 975,8.4,Critical,ASSET-00039,1,Low,235
+VULN-0050,CVE-DOC-8015,Insecure deserialization in API endpoint 413,7.0,High,ASSET-00010,1,Low,33
+VULN-0068,CVE-DOC-9006,Unauthenticated remote code execution in web service component 125,7.6,Critical,ASSET-00010,1,Medium,73
+VULN-0058,CVE-DOC-6026,CSRF vulnerability in user management interface 812,4.7,Medium,ASSET-00041,1,High,244
+VULN-0097,CVE-DOC-9007,Unauthenticated SQL injection in admin portal component 463,9.6,Critical,ASSET-00044,0,Medium,686
+VULN-0096,CVE-DOC-8016,Path traversal vulnerability in file upload handler 817,6.5,High,ASSET-00009,1,Medium,220
+VULN-0011,CVE-DOC-9008,Remote memory corruption in network stack handler 944,8.1,Critical,ASSET-00040,0,High,136
+VULN-0081,CVE-DOC-9009,Critical buffer overflow in authentication module 358,9.4,Critical,ASSET-00044,0,High,585
+VULN-0060,CVE-DOC-9010,Critical buffer overflow in authentication module 967,9.3,Critical,ASSET-00011,1,High,485
+VULN-0062,CVE-DOC-9011,Unauthenticated remote code execution in web service component 435,9.0,Critical,ASSET-00024,0,Low,485
+VULN-0067,CVE-DOC-9012,Remote memory corruption in network stack handler 803,9.1,Critical,ASSET-00003,0,Medium,195
+VULN-0094,CVE-DOC-8017,Path traversal vulnerability in file upload handler 993,6.0,High,ASSET-00013,1,Low,100
+VULN-0004,CVE-DOC-8018,Path traversal vulnerability in file upload handler 709,6.1,High,ASSET-00032,1,High,442
+VULN-0015,CVE-DOC-6027,Weak password policy enforcement in module 266,4.4,Medium,ASSET-00004,0,Medium,434
+VULN-0076,CVE-DOC-8019,Privilege escalation via misconfigured service 489,5.6,High,ASSET-00008,0,Medium,479
+VULN-0063,CVE-DOC-8020,Insecure deserialization in API endpoint 490,6.4,High,ASSET-00010,0,High,56
+VULN-0095,CVE-DOC-6028,CSRF vulnerability in user management interface 953,4.0,Medium,ASSET-00043,1,High,670
+VULN-0008,CVE-DOC-6029,Unvalidated redirect in authentication flow 463,3.8,Medium,ASSET-00019,0,High,101
+VULN-0069,CVE-DOC-6030,Unvalidated redirect in authentication flow 985,4.4,Medium,ASSET-00035,1,Low,413
+VULN-0023,CVE-DOC-8021,Path traversal vulnerability in file upload handler 440,6.7,High,ASSET-00008,0,High,348
+VULN-0007,CVE-DOC-9013,Unauthenticated remote code execution in web service component 505,9.1,Critical,ASSET-00027,1,Low,255
+VULN-0041,CVE-DOC-9014,Critical buffer overflow in authentication module 822,9.8,Critical,ASSET-00050,0,Low,195
+VULN-0088,CVE-DOC-9015,Unauthenticated remote code execution in web service component 898,7.6,Critical,ASSET-00035,1,High,460
+VULN-0089,CVE-DOC-8022,Privilege escalation via misconfigured service 403,7.3,High,ASSET-00022,0,Low,433
+VULN-0070,CVE-DOC-9016,Zero-day privilege escalation in kernel driver 292,9.9,Critical,ASSET-00024,0,Low,286
+VULN-0092,CVE-DOC-6031,Weak password policy enforcement in module 356,5.1,Medium,ASSET-00025,1,Medium,256
+VULN-0025,CVE-DOC-6032,Weak password policy enforcement in module 353,5.3,Medium,ASSET-00015,1,Low,454
+VULN-0087,CVE-DOC-3019,Verbose logging exposing non-sensitive metadata 418,0.6,Low,ASSET-00024,1,High,101
+VULN-0002,CVE-DOC-9017,Unauthenticated SQL injection in admin portal component 824,7.9,Critical,ASSET-00033,1,Low,668
+VULN-0397,CVE-DOC-6033,Unvalidated redirect in authentication flow 689,5.0,Medium,ASSET-00499,1,High,16
+VULN-0490,CVE-DOC-3020,Informational banner disclosure on service 929,1.9,Low,ASSET-00976,0,Low,243
+VULN-0459,CVE-DOC-6034,Information disclosure via verbose error messages 579,3.8,Medium,ASSET-01270,1,Low,417
+VULN-0247,CVE-DOC-8023,Path traversal vulnerability in file upload handler 205,5.9,High,ASSET-01240,0,Medium,493
+VULN-0104,CVE-DOC-8024,SQL injection vulnerability in reporting module 540,7.1,High,ASSET-00055,1,Low,411
+VULN-0488,CVE-DOC-8025,Path traversal vulnerability in file upload handler 791,6.6,High,ASSET-01249,0,Low,169
+VULN-0280,CVE-DOC-3021,Weak cipher suite in legacy protocol handler 238,0.4,Low,ASSET-01244,1,Medium,3
+VULN-0106,CVE-DOC-9018,Remote memory corruption in network stack handler 487,8.0,Critical,ASSET-01310,0,Medium,272
+VULN-0227,CVE-DOC-9019,Unauthenticated SQL injection in admin portal component 855,8.2,Critical,ASSET-01480,1,Medium,293
+VULN-0154,CVE-DOC-6035,Outdated TLS configuration on service endpoint 709,3.9,Medium,ASSET-01135,1,Medium,714
+VULN-0471,CVE-DOC-8026,Cross-site scripting in dashboard component 918,7.3,High,ASSET-00242,1,High,570
+VULN-0233,CVE-DOC-9020,Zero-day privilege escalation in kernel driver 456,9.5,Critical,ASSET-00709,1,High,499
+VULN-0457,CVE-DOC-8027,Privilege escalation via misconfigured service 874,7.4,High,ASSET-00750,1,Low,195
+VULN-0174,CVE-DOC-6036,Outdated TLS configuration on service endpoint 467,5.0,Medium,ASSET-00504,0,Medium,223
+VULN-0145,CVE-DOC-9021,Unauthenticated SQL injection in admin portal component 629,9.2,Critical,ASSET-00917,1,Low,594
+VULN-0176,CVE-DOC-6037,Weak password policy enforcement in module 396,5.2,Medium,ASSET-01005,1,High,556
+VULN-0260,CVE-DOC-3022,Non-critical dependency with known low-severity issue 846,0.5,Low,ASSET-00471,1,Low,322
+VULN-0374,CVE-DOC-6038,Outdated TLS configuration on service endpoint 505,4.2,Medium,ASSET-00705,1,Low,52
+VULN-0445,CVE-DOC-8028,Cross-site scripting in dashboard component 161,6.9,High,ASSET-00108,1,High,489
+VULN-0401,CVE-DOC-6039,Unvalidated redirect in authentication flow 540,4.8,Medium,ASSET-00026,1,High,544
+VULN-0301,CVE-DOC-8029,Insecure deserialization in API endpoint 294,7.4,High,ASSET-00252,0,Low,59
+VULN-0164,CVE-DOC-9022,Zero-day privilege escalation in kernel driver 669,9.1,Critical,ASSET-00296,0,High,83
+VULN-0258,CVE-DOC-6040,Weak password policy enforcement in module 126,4.7,Medium,ASSET-00140,1,Low,71
+VULN-0430,CVE-DOC-8030,Path traversal vulnerability in file upload handler 157,5.9,High,ASSET-00350,1,High,70
+VULN-0202,CVE-DOC-3023,Weak cipher suite in legacy protocol handler 627,1.3,Low,ASSET-01331,1,High,241
+VULN-0146,CVE-DOC-6041,Weak password policy enforcement in module 250,4.3,Medium,ASSET-00160,0,Medium,123
+VULN-0249,CVE-DOC-8031,Insecure deserialization in API endpoint 512,7.3,High,ASSET-00835,0,High,253
+VULN-0010,CVE-DOC-9023,Unauthenticated SQL injection in admin portal component 899,7.8,Critical,ASSET-00716,0,High,609
+VULN-0387,CVE-DOC-6042,Outdated TLS configuration on service endpoint 361,3.5,Medium,ASSET-01050,0,Low,635
+VULN-0181,CVE-DOC-3024,Missing security headers on web page 384,1.9,Low,ASSET-01052,1,Low,430
+VULN-0183,CVE-DOC-6043,Information disclosure via verbose error messages 793,3.8,Medium,ASSET-00047,1,High,598
+VULN-0276,CVE-DOC-8032,Cross-site scripting in dashboard component 972,5.9,High,ASSET-00580,1,High,536
+VULN-0431,CVE-DOC-8033,Cross-site scripting in dashboard component 314,7.4,High,ASSET-00475,1,Medium,268
+VULN-0102,CVE-DOC-9024,Zero-day privilege escalation in kernel driver 533,8.0,Critical,ASSET-00998,1,Low,686
+VULN-0497,CVE-DOC-8034,SQL injection vulnerability in reporting module 190,7.2,High,ASSET-00318,1,High,322
+VULN-0173,CVE-DOC-8035,SQL injection vulnerability in reporting module 862,6.5,High,ASSET-00751,1,Low,272
+VULN-0127,CVE-DOC-9025,Unauthenticated SQL injection in admin portal component 959,8.2,Critical,ASSET-01322,0,Medium,135
+VULN-0150,CVE-DOC-6044,CSRF vulnerability in user management interface 499,3.7,Medium,ASSET-01311,1,High,661
+VULN-0006,CVE-DOC-8036,Cross-site scripting in dashboard component 535,7.1,High,ASSET-00340,1,Medium,469
+VULN-0163,CVE-DOC-9026,Critical buffer overflow in authentication module 457,9.3,Critical,ASSET-00516,1,Medium,75
+VULN-0499,CVE-DOC-8037,Path traversal vulnerability in file upload handler 656,5.8,High,ASSET-00721,0,Low,470
+VULN-0298,CVE-DOC-9027,Unauthenticated SQL injection in admin portal component 575,8.2,Critical,ASSET-01344,0,High,577
+VULN-0200,CVE-DOC-6045,CSRF vulnerability in user management interface 547,4.5,Medium,ASSET-01464,1,Low,76
+VULN-0494,CVE-DOC-9028,Remote memory corruption in network stack handler 155,8.8,Critical,ASSET-01328,0,High,219
+VULN-0446,CVE-DOC-8038,Privilege escalation via misconfigured service 653,5.9,High,ASSET-00005,0,High,272
+VULN-0352,CVE-DOC-9029,Unauthenticated SQL injection in admin portal component 104,8.4,Critical,ASSET-00194,1,Low,358
+VULN-0254,CVE-DOC-8039,SQL injection vulnerability in reporting module 114,5.5,High,ASSET-01432,0,Low,251
+VULN-0281,CVE-DOC-8040,Cross-site scripting in dashboard component 655,6.3,High,ASSET-00119,1,Medium,292
+VULN-0315,CVE-DOC-8041,Cross-site scripting in dashboard component 142,7.3,High,ASSET-00596,0,Low,449
+VULN-0273,CVE-DOC-8042,Privilege escalation via misconfigured service 653,7.0,High,ASSET-00345,0,High,721
+VULN-0211,CVE-DOC-8043,Insecure deserialization in API endpoint 934,7.3,High,ASSET-00715,1,Medium,627
+VULN-0113,CVE-DOC-6046,Information disclosure via verbose error messages 858,3.5,Medium,ASSET-00543,1,High,542
+VULN-0194,CVE-DOC-9030,Unauthenticated SQL injection in admin portal component 435,8.2,Critical,ASSET-00242,1,Low,684
+VULN-0434,CVE-DOC-6047,Outdated TLS configuration on service endpoint 435,4.5,Medium,ASSET-01018,0,High,307
+VULN-0039,CVE-DOC-3025,Weak cipher suite in legacy protocol handler 950,2.0,Low,ASSET-00545,0,High,107
+VULN-0424,CVE-DOC-6048,CSRF vulnerability in user management interface 666,5.2,Medium,ASSET-00386,0,Low,271
+VULN-0354,CVE-DOC-9031,Critical buffer overflow in authentication module 562,8.3,Critical,ASSET-01445,1,Low,110
+VULN-0223,CVE-DOC-8044,SQL injection vulnerability in reporting module 567,5.8,High,ASSET-00576,1,High,567
+VULN-0495,CVE-DOC-3026,Non-critical dependency with known low-severity issue 616,0.8,Low,ASSET-00333,1,Low,279
+VULN-0152,CVE-DOC-6049,Outdated TLS configuration on service endpoint 835,4.9,Medium,ASSET-00920,0,Medium,620
+VULN-0470,CVE-DOC-9032,Unauthenticated remote code execution in web service component 237,8.3,Critical,ASSET-01282,1,Low,352
+VULN-0462,CVE-DOC-8045,Path traversal vulnerability in file upload handler 440,7.1,High,ASSET-00276,1,Low,704
+VULN-0166,CVE-DOC-8046,SQL injection vulnerability in reporting module 293,6.0,High,ASSET-00991,1,High,271
+VULN-0351,CVE-DOC-3027,Informational banner disclosure on service 429,2.8,Low,ASSET-00714,1,High,501
+VULN-0119,CVE-DOC-6050,Unvalidated redirect in authentication flow 967,4.5,Medium,ASSET-00959,1,Medium,53
+VULN-0327,CVE-DOC-6051,Unvalidated redirect in authentication flow 695,4.0,Medium,ASSET-00594,0,Low,650
+VULN-0124,CVE-DOC-3028,Informational banner disclosure on service 442,2.8,Low,ASSET-01254,1,Medium,284
+VULN-0382,CVE-DOC-6052,Information disclosure via verbose error messages 869,4.4,Medium,ASSET-01119,0,Low,4
+VULN-0216,CVE-DOC-3029,Missing security headers on web page 123,0.5,Low,ASSET-00799,1,Medium,134
+VULN-0371,CVE-DOC-9033,Critical buffer overflow in authentication module 703,8.5,Critical,ASSET-00236,0,High,269
+VULN-0405,CVE-DOC-6053,Weak password policy enforcement in module 536,4.9,Medium,ASSET-00239,1,Low,453
+VULN-0271,CVE-DOC-3030,Non-critical dependency with known low-severity issue 682,1.0,Low,ASSET-00741,1,High,723
+VULN-0101,CVE-DOC-8047,Path traversal vulnerability in file upload handler 109,6.5,High,ASSET-01052,1,Medium,575
+VULN-0433,CVE-DOC-8048,Cross-site scripting in dashboard component 184,6.1,High,ASSET-00764,1,Low,115
+VULN-0305,CVE-DOC-9034,Critical buffer overflow in authentication module 153,8.1,Critical,ASSET-00100,0,Low,708
+VULN-0333,CVE-DOC-3031,Verbose logging exposing non-sensitive metadata 638,1.3,Low,ASSET-00619,1,Low,559
+VULN-0297,CVE-DOC-3032,Non-critical dependency with known low-severity issue 936,3.1,Low,ASSET-00808,1,Low,379
+VULN-0213,CVE-DOC-6054,CSRF vulnerability in user management interface 679,4.0,Medium,ASSET-01011,1,High,566
+VULN-0274,CVE-DOC-9035,Unauthenticated remote code execution in web service component 578,8.2,Critical,ASSET-00027,0,Low,441
+VULN-0289,CVE-DOC-6055,Unvalidated redirect in authentication flow 341,4.6,Medium,ASSET-00099,1,Low,43
+VULN-0417,CVE-DOC-6056,Weak password policy enforcement in module 632,5.0,Medium,ASSET-01376,0,Medium,374
+VULN-0322,CVE-DOC-8049,Path traversal vulnerability in file upload handler 344,5.6,High,ASSET-00323,1,Low,367
+VULN-0467,CVE-DOC-6057,Unvalidated redirect in authentication flow 283,3.9,Medium,ASSET-01394,0,Low,699
+VULN-0125,CVE-DOC-6058,Information disclosure via verbose error messages 252,3.7,Medium,ASSET-01498,1,Low,683
+VULN-0479,CVE-DOC-8050,Path traversal vulnerability in file upload handler 483,6.2,High,ASSET-01436,0,Low,363
+VULN-0123,CVE-DOC-6059,Unvalidated redirect in authentication flow 235,5.1,Medium,ASSET-00975,1,High,417
+VULN-0458,CVE-DOC-6060,Outdated TLS configuration on service endpoint 264,5.3,Medium,ASSET-00006,1,High,159
+VULN-0391,CVE-DOC-6061,Outdated TLS configuration on service endpoint 110,3.9,Medium,ASSET-00170,1,Low,167
+VULN-0178,CVE-DOC-3033,Weak cipher suite in legacy protocol handler 227,2.7,Low,ASSET-00823,1,Low,423
+VULN-0386,CVE-DOC-9036,Critical buffer overflow in authentication module 672,8.8,Critical,ASSET-00125,0,Low,184
+VULN-0240,CVE-DOC-6062,Information disclosure via verbose error messages 872,4.9,Medium,ASSET-01327,1,High,341
+VULN-0284,CVE-DOC-8051,Insecure deserialization in API endpoint 507,6.4,High,ASSET-01358,0,Medium,686
+VULN-0005,CVE-DOC-9037,Unauthenticated remote code execution in web service component 479,9.5,Critical,ASSET-01378,1,High,255
+VULN-0350,CVE-DOC-6063,Weak password policy enforcement in module 112,3.6,Medium,ASSET-01169,1,Medium,164
+VULN-0161,CVE-DOC-6064,Weak password policy enforcement in module 575,5.3,Medium,ASSET-00373,1,High,111
+VULN-0473,CVE-DOC-3034,Weak cipher suite in legacy protocol handler 856,1.1,Low,ASSET-00219,1,Medium,40
+VULN-0172,CVE-DOC-3035,Verbose logging exposing non-sensitive metadata 427,1.0,Low,ASSET-00411,1,Medium,228
+VULN-0105,CVE-DOC-8052,Path traversal vulnerability in file upload handler 215,6.7,High,ASSET-00240,0,Low,472
+VULN-0414,CVE-DOC-3036,Verbose logging exposing non-sensitive metadata 377,1.2,Low,ASSET-00032,1,Medium,313
+VULN-0427,CVE-DOC-6065,Weak password policy enforcement in module 989,4.9,Medium,ASSET-00022,1,Low,229
+VULN-0195,CVE-DOC-6066,Outdated TLS configuration on service endpoint 908,4.4,Medium,ASSET-00432,1,Low,676
+VULN-0299,CVE-DOC-3037,Informational banner disclosure on service 792,1.5,Low,ASSET-00730,1,Low,409
+VULN-0167,CVE-DOC-6067,Outdated TLS configuration on service endpoint 746,4.4,Medium,ASSET-00381,1,Medium,286
+VULN-0141,CVE-DOC-3038,Missing security headers on web page 373,1.9,Low,ASSET-01310,1,Low,286
+VULN-0109,CVE-DOC-8053,Privilege escalation via misconfigured service 451,7.1,High,ASSET-00161,1,Medium,657
+VULN-0243,CVE-DOC-9038,Unauthenticated remote code execution in web service component 860,9.3,Critical,ASSET-01255,1,High,410
+VULN-0218,CVE-DOC-8054,SQL injection vulnerability in reporting module 420,6.0,High,ASSET-00906,1,High,550
+VULN-0340,CVE-DOC-8055,SQL injection vulnerability in reporting module 471,7.1,High,ASSET-00222,1,Medium,29
+VULN-0171,CVE-DOC-6068,Weak password policy enforcement in module 944,5.3,Medium,ASSET-00791,1,Low,268
+VULN-0300,CVE-DOC-3039,Missing security headers on web page 951,2.7,Low,ASSET-00846,1,Low,595
+VULN-0266,CVE-DOC-6069,Outdated TLS configuration on service endpoint 300,4.7,Medium,ASSET-01282,1,Medium,40
+VULN-0133,CVE-DOC-6070,Information disclosure via verbose error messages 898,4.0,Medium,ASSET-00191,1,Low,611
+VULN-0199,CVE-DOC-6071,Information disclosure via verbose error messages 581,5.2,Medium,ASSET-00011,0,Medium,354
+VULN-0361,CVE-DOC-8056,Path traversal vulnerability in file upload handler 759,6.6,High,ASSET-00747,0,High,322
+VULN-0329,CVE-DOC-6072,Outdated TLS configuration on service endpoint 266,5.4,Medium,ASSET-00238,0,Medium,621
+VULN-0132,CVE-DOC-3040,Missing security headers on web page 367,3.3,Low,ASSET-00116,1,High,119
+VULN-0257,CVE-DOC-6073,Information disclosure via verbose error messages 224,4.8,Medium,ASSET-01094,1,Medium,591
+VULN-0151,CVE-DOC-9039,Remote memory corruption in network stack handler 188,9.2,Critical,ASSET-00659,1,Low,261
+VULN-0288,CVE-DOC-8057,Cross-site scripting in dashboard component 231,5.8,High,ASSET-00434,1,Low,726
+VULN-0392,CVE-DOC-8058,SQL injection vulnerability in reporting module 106,6.0,High,ASSET-00775,1,Medium,2
+VULN-0465,CVE-DOC-8059,Cross-site scripting in dashboard component 354,6.7,High,ASSET-00120,1,High,552
+VULN-0291,CVE-DOC-3041,Non-critical dependency with known low-severity issue 635,0.5,Low,ASSET-00326,1,High,687
+VULN-0285,CVE-DOC-6074,CSRF vulnerability in user management interface 188,4.8,Medium,ASSET-00575,0,Low,373
+VULN-0193,CVE-DOC-9040,Unauthenticated remote code execution in web service component 422,8.7,Critical,ASSET-00490,1,Medium,72
+VULN-0261,CVE-DOC-6075,CSRF vulnerability in user management interface 248,3.9,Medium,ASSET-01282,1,High,339
+VULN-0234,CVE-DOC-9041,Unauthenticated remote code execution in web service component 335,7.9,Critical,ASSET-00245,0,High,322
+VULN-0420,CVE-DOC-8060,Path traversal vulnerability in file upload handler 980,6.1,High,ASSET-00553,1,High,128
+VULN-0142,CVE-DOC-9042,Zero-day privilege escalation in kernel driver 643,8.6,Critical,ASSET-00293,0,High,308
+VULN-0259,CVE-DOC-6076,Weak password policy enforcement in module 460,4.5,Medium,ASSET-01235,1,High,317
+VULN-0475,CVE-DOC-8061,Path traversal vulnerability in file upload handler 811,7.3,High,ASSET-00228,0,High,419
+VULN-0093,CVE-DOC-6077,CSRF vulnerability in user management interface 285,5.1,Medium,ASSET-00025,1,Medium,413
+VULN-0028,CVE-DOC-6078,CSRF vulnerability in user management interface 139,5.3,Medium,ASSET-00016,0,High,303
+VULN-0030,CVE-DOC-6079,Information disclosure via verbose error messages 472,4.1,Medium,ASSET-00049,0,High,131
+VULN-0086,CVE-DOC-8062,Insecure deserialization in API endpoint 802,5.8,High,ASSET-00021,1,Low,431
+VULN-0080,CVE-DOC-3042,Verbose logging exposing non-sensitive metadata 868,2.2,Low,ASSET-00038,0,High,389
+VULN-0066,CVE-DOC-6080,CSRF vulnerability in user management interface 974,4.4,Medium,ASSET-00045,0,High,179
